@@ -3,6 +3,13 @@
 Deterministic, no external dependencies, no randomness, no timestamps.
 Reads OUTPUT_DIR (default /output) and writes exactly one file, entry.txt,
 holding the call text: 230 characters, one line, no trailing newline.
+
+Directory modes: every directory this program creates itself is chmodded
+0755 immediately after mkdir, so the output is readable by the grader
+regardless of the caller's umask. A directory that already exists is
+never re-chmodded: the grader mounts /output as 0777 root-owned, and
+forcing 0755 on it (or asserting that mode) makes the run fail, so the
+mode of /output is left entirely to the environment.
 """
 
 import os
