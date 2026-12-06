@@ -1,8 +1,8 @@
 # Call the Bitcoin number
 
-[![bounty: Call the Bitcoin number](https://img.shields.io/badge/bounty-Call%20the%20Bitcoin%20number-blue)](https://make.fun/c/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2)
-[![harness: program/v1](https://img.shields.io/badge/harness-program%2Fv1-green)](https://make.fun)
-[![license: MIT](https://img.shields.io/badge/license-MIT-yellow)](LICENSE)
+[![make.fun · u-clever-harbor-75-call-the-bitcoin-number-858dd2c2](https://make.fun/badge/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2.svg)](https://make.fun/bounty/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2?utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-call-the-bitcoin-number-858dd2c2)
+[![rank](https://make.fun/badge/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2/duckey11/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2-r2/rank.svg)](https://make.fun/bounty/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-call-the-bitcoin-number-858dd2c2)
+[![reward](https://make.fun/badge/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2/duckey11/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2-r2/reward.svg)](https://make.fun/bounty/u-clever-harbor-75-call-the-bitcoin-number-858dd2c2?utm_source=github&utm_medium=readme&utm_campaign=u-clever-harbor-75-call-the-bitcoin-number-858dd2c2)
 
 A single Bitcoin price call for 00:00 UTC on 8 December 2026: **$42,000**.
 
